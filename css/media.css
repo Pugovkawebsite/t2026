@@ -1,0 +1,344 @@
+@media(max-width: 1441px) {
+    .container {
+       width: 1160px;
+    }
+    .product {
+        width: 565px;
+    }
+    .about__content__img__1 {
+        width: 565px;
+        height: 161px;
+    }
+    .about__content__img__2 {
+        width: 270px;
+        height: 129px;
+    }
+    .about__content__img__3 {
+        width: 268px;
+        height: 129px;
+    }
+    .about__content__img {
+        width: 565px;
+        height: 315px;
+    }
+    .about__content__text {
+        width: 565px;
+        height: 468px;
+    }
+    .about {
+        width: 1160px;
+        height: 547px;
+    }
+    .about__content__text__wrap {
+        width: 565px;
+        height: 392px;
+    }
+    .about__content__text__advantage {
+        height: 184px;
+    }
+    .about__content__text__advantage__img {
+        align-self: center;
+    }
+    .content {
+        height: 1502px;
+    }
+    .main {
+        height: 1712px;
+    }
+}
+@media(max-width: 1200px) {
+    .header__menu {
+        display: none;
+    }
+    .container {
+        width: 768px;
+    }
+    .gamburger {
+        display: block;
+        width: 50px;
+        height: 50px;
+        border: 1px solid #272a33;
+        border-radius: 8px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+    }
+    .gamburger__wrap {
+        width: 23px;
+        height: 18px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .gamburger__wrap span {
+        border-radius: 100px;
+        width: 23px;
+        height: 2px;
+        background: #272a33;
+    }
+    .title {
+        font-size: 30px;
+    }
+    .product {
+        width: 768px;
+        border: 1px solid #dedede;
+    }
+    .products__wrapper {
+        height: 1470px;
+    }
+    .main {
+        height: 2747px;
+    }
+    .products {
+        height: 1617px;
+    }
+    .content {
+        height: 2569px;
+    }
+    .about__content__img__1 {
+        width: 768px;
+        height: 220px;
+    }
+    .about__content__img__2 {
+        width: 367px;
+        height: 176px;
+    }
+    .about__content__img__3 {
+        width: 364px;
+        height: 176px;
+    }
+    .about__content {
+        flex-direction: column;
+    }
+    .about__content__img {
+        width: 100%;
+        height: 429px;
+    }
+    .about {
+        width: 768px;
+        height: 902px;
+    }
+    .about__content__text {
+        height: 372px;
+        width: 100%;
+    }
+    .about__content__text__wrap {
+        width: 100%;
+        height: 296px;
+    }
+    .about__content__text__advantage {
+        height: 136px;
+    }
+    .container__mini {
+        width: 768px;
+    }
+    .menu-adaptive__nav {
+        width: 100%;
+        height: 320px;
+        margin-top: 10px;
+    }
+    .menu-adaptive__nav__elem {
+        border-bottom: 1px solid #d5dfe9;
+        padding: 20px 0px;
+        width: 100%;
+        height: 64px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 150%;
+        text-transform: uppercase;
+        color: #272a33;
+        cursor: pointer;
+    }
+    .menu-adaptive__header {
+        width: 100%;
+        height: 78px;
+        border-bottom: 1px solid #eaeff4;
+        display: flex;
+        justify-content: center;
+
+    }
+    .close {
+        width: 50px;
+        height: 50px;
+        border: 1px solid #272a33;
+        border-radius: 8px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+     .menu-adaptive__header__wrap {
+        width: 768px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+@media(max-width: 790px) {
+    .main {
+        height: 2678px;
+    }
+    .container {
+        width: 576px;
+    }
+    .header {
+        height: 78px;
+    }
+    .title {
+        font-size: 20px;
+    }
+    .product {
+        width: 576px;
+    }
+    .products {
+        height: 1600px;
+    }
+    .content {
+        height: 2499px;
+    }
+    .about {
+        width: 576px;
+        height: 849px;
+    }
+    .about__content__img__1 {
+        width: 100%;
+        height: 165px;
+    }
+    .about__content__img__2 {
+        width: 275px;
+        height: 132px;
+    }
+    .about__content__img__3 {
+        width: 273px;
+        height: 132px;
+    }
+    .about__content__img {
+        height: 321px;
+    }
+    .about__content__text {
+        height: 444px;
+    }
+    .about__content__text__advantage {
+        height: 184px;
+    }
+    .about__content__text__wrap {
+        height: 368px;
+    }
+        
+    .container__mini {
+        width: 576px;
+    }
+    
+    .menu-adaptive__header__wrap {
+        width: 576px;
+    }
+    
+}
+@media(max-width: 590px) {
+    .container__mini {
+        width: 360px;
+    }
+    .menu-adaptive__header__wrap {
+        width: 360px;
+    }
+    .close {
+        width: 46px;
+        height: 46px;
+    }
+    .container {
+        width: 360px;
+    }
+    .gamburger {
+        width: 46px;
+        height: 46px;
+    }
+    .product__img {
+        width: 170px;
+        height: 170px;
+    }
+    .product {
+        flex-direction: column;
+        width: 170px;
+        height: 373px;
+    }
+    .product__description {
+        padding: 10px;
+        width: 170px;
+        height: 203px;
+    }
+    .product__name span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 150%;
+    }
+    .product__store__text {
+        font-size: 14px;
+    }
+    .button-main {
+        width: 150px;
+        height: 43px;
+        font-weight: 400;
+        font-size: 16px;
+    }
+    .product__name {
+        min-height: 100px;
+    }
+    .product__name span {
+        line-height: 130%;
+    }
+    #product_5 {
+        display: none;
+    }
+     #product_6 {
+        display: none;
+    }
+    .products__wrapper {
+        height: 766px
+    }
+    .products {
+        height: 876px;
+    }
+    .title {
+        line-height: 120%;
+        font-size: 19px;
+    }
+    .about__content__img__1 {
+        height: 103px;
+        border-radius: 8px;
+    }
+    .about__content__img__2 {
+        width: 172px;
+        height: 82px;
+    }
+    .about__content__img__3 {
+        width: 172px;
+        height: 82px;
+    }
+    .about__content__img {
+        height: 201px;
+    }
+    .about {
+        width: 100%;
+        height: 843px;
+    }
+    .about__content__text__wrap {
+        height: 512px;
+    }
+    .about__content__text__advantage {
+        height: 232px;
+    }
+    .about__content__text {
+        height: 578px;
+    }
+    .content {
+        height: 1769px;
+    }
+    .main {
+        height: 1948px;
+    }
+    .logo {
+        width: 185px;
+        height: 39px;
+    }
+}
+
